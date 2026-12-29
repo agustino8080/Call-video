@@ -1,0 +1,16 @@
+{
+  "name": "nexo-videollamada",
+  "version": "1.0.0",
+  "description": "Nexo — videollamada WebRTC con salas, chat, archivos y PWA instalable",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "selfsigned": "^5.5.0",
+    "ws": "^8.23.2"
+  }
+}
